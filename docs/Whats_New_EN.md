@@ -7,6 +7,7 @@
 - Online room redesigned: the host edits every Custom Match option (team sizes, tiers, start level and crystals, bot personalities, rules, class caps, commanders, A/B vehicles, seed, per-player settings) in the same window as offline, and everyone sees the same settings summary. Each player picks any vehicle, not just Tier 1.
 - Online room: typing in the password and team-size boxes is no longer interrupted.
 - Online security & stability polish: stricter fog-of-war snapshot filtering (hides enemy tactical state, shockwaves, and hidden kill positions), packet size limits, automatic UPnP port cleanup on exit, cross-language reject messages, and fixed offline GM toggle indicators.
+- Bugfixes & polish: bots, drones, and turrets no longer fire direct shots into low walls (while keeping vision over them); inapplicable upgrade tracks (such as Overheat Cooling on non-overheat drum vehicles like EXP-25) are now hidden; fixed a giant crosshair reload-flash circle persisting after restarting a match; online room inputs now support Enter to create/join and show clipboard copy confirmation.
 - License: **CC BY-NC-SA 4.0**, by IRonROOT578 (GitHub). See LICENSE.txt.
 
 ## 2026-12-02
