@@ -24,6 +24,7 @@ BASIC CONTROLS (rebind in Esc -> Settings)
   1 - 4          Use items
   Tab            Maintenance panel (upgrades, evolution, shop)
   F1             In-game help and vehicle guide
+  Alt (hold)     Show all HP bars, HP numbers and names
   Esc            Pause menu and settings
 
 GUIDES (folder "docs")
@@ -35,7 +36,7 @@ GUIDES (folder "docs")
 THE GAME
 - Top-down 10v10 team tank battle: hold capture points, upgrade your
   team core from Tier 1 to 7, then destroy the enemy core.
-- 74 vehicles on 10 routes (20 Tier-7 specializations) plus 30
+- 78 vehicles on 10 routes (20 Tier-7 specializations) plus 32
   experimental EXP vehicles (Custom Match / Tester panel).
 - 9 symmetric maps; front/side/rear armor, angles and ricochets.
 
