@@ -21,7 +21,7 @@ Press **F1** in game at any time for the built-in help and vehicle guide.
 | `W A S D` / arrows | Move. **Omni mode**: moves in screen directions. **Tank mode**: W/S drive and reverse, A/D turn the hull. |
 | `V` or `F2` | Toggle Omni / Tank driving |
 | Mouse + Left click | Aim and fire. Side and rear hits do more damage. |
-| Mouse wheel / `C` | Zoom / long-view camera (for long-range and artillery vehicles) |
+| Mouse wheel / `C` | Zoom / Move view toggle (for long-range ≥ 110 m & artillery vehicles) |
 | `Space` / `F` | Active skill 1 / active skill 2 |
 | `E` | Deploy / special (walls, mines, siege mode, …) |
 | `Q` | Second special (switch ammo, manual reload, AI sub-gun mode) |
@@ -50,7 +50,7 @@ Vehicles with a deploy / siege mode show the remaining switch time on the skill 
 
 ## 4. Growth and economy
 
-- **Crystals** (personal): from resource shapes, monsters and enemy vehicles. Spend them to level up and get **upgrade points**.
+- **Crystals** (personal): from resource shapes, monsters and enemy vehicles. Spend them to level up and get **upgrade points**. Turn on **Auto-allocate** in the Maintenance panel to have new points spent in the same order you assigned them by hand.
 - **Core blocks**: dropped by big reactor cores. Bring them home to give your team a lot of materials.
 - **Evolution**: when your level is high enough, evolve in the field to the next tier. You may stay on your route or switch to a neighbouring one. At Tier 7 there are 20 specializations.
 - **Base swap**: inside your base safe zone you can switch to any unlocked vehicle (90 s cooldown).
@@ -70,7 +70,7 @@ Vehicles with a deploy / siege mode show the remaining switch time on the skill 
 ## 6. Maps and terrain
 
 - 9 symmetric maps. Bushes hide you, mud slows you, ice makes you slide. Pits block vehicles but shells fly over them.
-- **Passage limits**: fragile bridges have a weight limit, rubble needs a minimum weight, narrow passages limit vehicle width. Passages your vehicle can't use are marked with red stripes, and their label says "Your vehicle can't pass" or "Your vehicle can pass". If you drive into one, a message says why (for example "Fragile bridge: max 110 t, your vehicle 155 t").
+- **Passage limits**: fragile bridges have a weight limit, rubble needs a minimum weight, narrow passages limit vehicle width. Passages your vehicle can't use are marked with red stripes, and their label says "Your vehicle can't pass" or "Your vehicle can pass". If you drive into one, a message says why (for example "Fragile bridge: max 110 t, your vehicle 155 t"). After you evolve or swap, a notice warns you if your new vehicle can no longer use a passage your old one could.
 - Wild sentinels, wolf packs and a 3-phase boss drop crystals and core blocks.
 
 ## 7. Bots and custom matches

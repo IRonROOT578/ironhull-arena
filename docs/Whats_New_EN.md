@@ -2,7 +2,24 @@
 
 (English only.)
 
+## 2026-12-05 (update 2)
+- **Long-range vehicles can move view**: all vehicles with range ≥ 110 m (including long-range snipers, T5–T7 scouts/SPGs, and designated long-range vehicles, not only artillery) now automatically support **Move view** (`C`, extending the camera toward the cursor up to 50–160 m, or up to 170–190 m on heavy artillery). The skill-bar/settings label is unified as **Move view** (移動視野 / 시야 이동).
+
+## 2026-12-05
+- **New mode: Brawl 5v5** — in match setup, the Format button now cycles 10v10 → 12v12 → Brawl 5v5. Brawl lasts at most 18 minutes; siege barrages, core fortify, the all-out assault and the anti-stalemate rules all come earlier, and core tier thresholds scale with team size.
+- **Main mode is at least 10 per side**: 8v8 was removed (10v10 / 12v12). A saved 8v8 setting becomes 10v10.
+- **Export / import settings**: "Export settings…" / "Import settings…" at the bottom of Settings save or load one file with HUD detail, every item, keys and panel positions. A file that is not a settings file is rejected with the reason.
+- **After death, show** now defaults to "Same as last time" (same ally / free camera). On your first death there is no last time, so the camera stays where you fell.
+- **Vehicle change while dead**: you can evolve while dead (applies at once, no crystals spent). A base swap picked while dead is applied when you respawn at base; if you don't respawn at base it is cancelled and you are told.
+- **Base swap now costs crystals**: half the price of your next level (e.g. about 75 at Lv.10, 168 at Lv.20). The swap section shows the price, what you have and what you are missing. Evolving now refunds points spent on upgrades the new vehicle can't use ("N points refunded").
+- **Refund / reset buttons show prices**: "-1 (refund 20)", "Reset all (N)"; right after taking damage they say "You must avoid damage for 5 s before refunding points".
+- **Maintenance tab names are no longer cut off** in English and Korean: the text shrinks to fit and the full name shows on hover.
+
 ## 2026-12-04
+- **Auto-allocate (last build)**: a new toggle in the Maintenance panel (Upgrades tab). When it is on, unspent upgrade points are spent in the same order you assigned them by hand this match, including after you level up, change vehicle or die. Reset All Points clears the recorded order.
+- **Warning after a vehicle change**: if you evolve or swap into a vehicle that can no longer use a fragile bridge, rubble pile or narrow passage your old vehicle could use, a notice at the top tells you which limit and your new weight or width.
+- **English and Korean no longer show Chinese text** in the special-class slot notices (slot open, slot reserved, joined queue) or in in-match messages (pick-ups, purchases, item use, evolve/swap, zone capture, boss, final phase and more).
+- **Unspent crystals warning** on the vehicle card ("Unspent crystals 32: dying drops 16"); the special-class queue shows your position and, once a slot opens, how many seconds you have to switch (30 s); the spawn shield shows how many seconds are left.
 - **New experimental vehicles** (Custom Match / Tester panel):
   - **EXP-31 Hurricane MLRS Truck**: a fast rocket truck whose rear 6-tube rack fires wide HE saturation barrages (rear and side firing arc only; it can't aim straight ahead of the cab).
   - **EXP-32 Kibu Superheavy Multi-Turret**: a 155 t tank with a high-explosive main turret and two front AI sub-turrets that engage close targets.
