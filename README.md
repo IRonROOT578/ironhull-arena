@@ -1,4 +1,4 @@
-# IronHull Arena
+# IronHull Arena (Early Access)
 
 A top-down 10v10 team tank battle for Windows: hold capture points, upgrade your team core from Tier 1 to 7, and destroy the enemy core. Play against bots offline, or host an online match with other testers.
 
@@ -18,6 +18,11 @@ A top-down 10v10 team tank battle for Windows: hold capture points, upgrade your
 | 한국어 | [README_한국어.txt](README_한국어.txt) | [docs/How_to_Play_한국어.md](docs/How_to_Play_한국어.md) |
 
 What's new (English only): [docs/Whats_New_EN.md](docs/Whats_New_EN.md)
+
+## Early access & reporting problems
+This is an early-access tester build: balance and content still change between versions. Everything is free and unlocked, including the Tester (GM) panel (`F9`).
+
+Found a bug or have feedback? **[Open an issue](../../issues)** — a screenshot, the vehicle and the map help a lot.
 
 ## License
 IronHull Arena by **IRonROOT578** is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): non-commercial use, modifications allowed, share alike, credit the author. See [LICENSE](LICENSE).

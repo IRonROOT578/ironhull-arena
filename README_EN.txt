@@ -1,4 +1,4 @@
-IronHull Arena - Windows 64-bit (no install needed)
+IronHull Arena - Windows 64-bit (no install needed) - EARLY ACCESS
 ====================================================
 
 HOW TO START
@@ -36,7 +36,7 @@ GUIDES (folder "docs")
 THE GAME
 - Top-down 10v10 team tank battle: hold capture points, upgrade your
   team core from Tier 1 to 7, then destroy the enemy core.
-- 78 vehicles on 10 routes (20 Tier-7 specializations) plus 32
+- 78 vehicles on 10 routes (20 Tier-7 specializations) plus 38
   experimental EXP vehicles (Custom Match / Tester panel).
 - 9 symmetric maps; front/side/rear armor, angles and ricochets.
 
@@ -49,6 +49,14 @@ ONLINE MATCH (TESTERS)
   are filled with bots. In a match, press F10 for the room panel.
 - If players can't connect, everyone installs ZeroTier, joins the same network,
   and uses the host's ZeroTier address. Details: docs/How_to_Play_EN.md.
+
+EARLY ACCESS / REPORTING PROBLEMS
+- This is an early-access tester build: balance and content still change
+  between versions. Everything is free and unlocked, including the
+  Tester (GM) panel (F9).
+- Found a bug or have feedback? Open an issue (a screenshot, the vehicle
+  and the map help a lot):
+  https://github.com/IRonROOT578/ironhull-arena/issues
 
 LICENSE
 - IronHull Arena by IRonROOT578 (GitHub), licensed CC BY-NC-SA 4.0:

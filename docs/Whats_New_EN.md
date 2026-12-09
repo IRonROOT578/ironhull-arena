@@ -2,6 +2,37 @@
 
 (English only.)
 
+## 2026-12-09
+- **New experimental vehicles** (Custom Match / Tester panel):
+  - **EXP-35 Surge Battlecruiser**: triple main gun plus two AI secondary guns on each side — strongest when broadside to the enemy.
+  - **EXP-36 Dawnwind AA Destroyer**: fast and light; high-velocity twin main gun and bow/stern AI guns that also shoot drones.
+  - **EXP-37 Islewind Torpedo Destroyer**: the fastest ship; its main weapon is **three rotating torpedo racks** firing 5-torpedo spreads to either side. Each rack has its own firing arc and reloads on its own; racks turn over when you switch sides. `Q` switches between **5-torpedo fan** (wide, hard to dodge) and **Narrow spread** (all 5 can hit). The crosshair ring is split into 3 segments (front / mid / rear): green = loaded, gold = reloading.
+  - **EXP-38 Frosthammer Pike-Nose Heavy (IS-7 reference)**: a fast assault heavy tank with a pike nose (angled front plates), mechanized loading, a roof AA machine gun and two rear-facing turret machine guns.
+- **Torpedoes are stealthier but slower**: torpedoes are spotted later than other shells, but they also travel slower by the same factor, so you get the same time to react once you see one.
+- **Team supply is fairer**: 20% of every split always goes to whoever contributed; **healing allies now counts** as contribution; part of the rest is shared evenly so capturing, scouting and tanking still pay.
+- **Cargo depends on vehicle weight** (×0.6 light to ×1.4 heaviest). Bots no longer send artillery or the slowest vehicles on long resource runs.
+- **Enemy deployed turrets block and can be rammed**; your own team's turrets can still be driven through.
+- **Combat rules**: angled armor now shows the effective thickness when a shot fails to penetrate (e.g. "No penetration eff. 312"); "Ricochet" now only means a real ricochet off a steep angle; AP shells straighten slightly on angled plates; explosive shells and area blasts never ricochet. Ship bows count as angled plates.
+- **Smarter AI**: bots reverse instead of turning their back when retreating, artillery bots keep to their own range and relocate when hit, and collectors no longer get stuck on stepped walls.
+- **New controls**: `Alt` + Left click places a tactical ping (bots respond); `M` opens the full tactical map; right click on the minimap or big map also pings.
+- **Visual fixes**: secondary turrets no longer blur while moving; drones, wild units and patrol turrets move smoothly; fixed-gun vehicles are no longer drawn with a rotating turret; each evolution line keeps its own hull shape from T2 up.
+- **Early access**: the main menu and window title now mark this as an early-access build and show where to report bugs: https://github.com/IRonROOT578/ironhull-arena/issues
+- **Text fixes**: "No penetration" and "Ricochet" are now two different messages in English and Korean (before, both said Ricochet); EXP-37 rack labels read Fwd / Mid / Aft.
+- **Fixes**: several skills that did nothing now work (EXP-32 / EXP-33 / EXP-35); English and Korean no longer show Chinese in some vehicle descriptions and tags; Valley & Castle no longer places explosive barrels inside the abyss.
+
+## 2026-12-06
+- **T7 / EXP Specialization Passives**: in the Maintenance panel (Upgrades & Level tab), T7 and experimental vehicles can now pick one of two specialization passives (costs half a level of crystals): **Assault Specialization** (+8% penetration, +10% energy on kill) or **Bastion Specialization** (+10% all-round armor, +12% out-of-combat self-repair / shield regen). Changing vehicles or resetting all points clears the choice.
+- **20 Unique Upgrades & T7 Hull Silhouettes**: expanded vehicle-specific unique upgrades to 20 (covering all 10 mainline T7 vehicles and 10 flagship EXP vehicles) and added 4 new hull silhouettes (`wedge`, `fortress`, `carrier`, `heavy_ram`).
+- **Central Heavy Guard Elite**: a neutral heavy armored guard (`heavy_guard`) now spawns near the central reactor at 2:30 (respawns every 3:00) with a directional frontal shield encouraging two-player flanking; defeating it drops 2 core blocks and high crystals.
+- **Smarter Team AI & Tactical Ping Response**: patrol/escort drones follow the invisible commander's Push / Defend / Expand focus; support and carrier bots escort frontline heavy tanks; sending tactical pings (Focus Fire / Defend / Rally) now prompts nearby friendly bots to reply and move to support.
+- **APHE Containment & Blast Leakage**: internal APHE detonations now scale with target hull thickness and size — thick heavy hulls contain the blast for stronger internal damage, while thin hulls or hull-shattering kills leak remaining blast energy outward to nearby enemy vehicles and drones.
+- **Mortar & Explosive Shell Fixes**: overhead lobbing shells (including **EXP-34 Sturmmörser**) now fly over mid-flight units to detonate reliably at the target point with full splash; explosive shells also properly splash when hitting cores, turrets, drones, mines, and wild units.
+- **Pure Sight-Blocking Fog/Forest & Map Polish**: added sight-blocking fog/canopy zones (blocks line of sight without blocking movement or shells) across Forest Ambush, Frost River, and Valley & Castle.
+- **UI & Quality-of-Life Fixes**:
+  - Fixed Maintenance panel specialization passive selection, instant auto-upgrade status sync (`Active` / `Paused`), and minimized panel height.
+  - Added low-energy crosshair warning rings, smoother free-camera respawn fade, and main-line T4/T5 balance smoothing (`T4-A1`, `T5-C2`).
+  - **EXP-31** now charges full 6-tube barrage energy during reload; **EXP-34** Move view range tuned to 75 m.
+
 ## 2026-12-05 (update 2)
 - **Long-range vehicles can move view**: all vehicles with range ≥ 110 m (including long-range snipers, T5–T7 scouts/SPGs, and designated long-range vehicles, not only artillery) now automatically support **Move view** (`C`, extending the camera toward the cursor up to 50–160 m, or up to 170–190 m on heavy artillery). The skill-bar/settings label is unified as **Move view** (移動視野 / 시야 이동).
 

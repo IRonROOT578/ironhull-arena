@@ -35,6 +35,8 @@ Press **F1** in game at any time for the built-in help and vehicle guide.
 | `F9` | Tester (GM) panel |
 | `F10` | Online room panel (during an online match) |
 | `Alt` (hold) | Show all HP bars, HP numbers and names while held (rebindable) |
+| `Alt` + Left click | Tactical ping on the battlefield (attack / defend / caution is picked from where you click); nearby friendly bots answer and move to help |
+| `M` | Full tactical map. Right click on the big map or the minimap also places a ping |
 
 The rings next to the crosshair show reload progress (inner) and remaining shells in the clip (outer).
 
@@ -43,7 +45,7 @@ Vehicles with a deploy / siege mode show the remaining switch time on the skill 
 ## 3. Combat
 
 - **Shield first, then armor**: shots hit the energy shield first (direction does not matter). After that, front / side / rear armor applies — the rear is usually weakest.
-- **Penetration and angles**: if your shell's penetration is too low for the armor at that angle, it **does no damage** ("not penetrated" / "ricochet"). Hit flat surfaces, or go for the sides and rear.
+- **Penetration and angles**: if your shell's penetration is too low for the armor at that angle, it **does no damage** ("No penetration" / "Ricochet"). Hit flat surfaces, or go for the sides and rear.
 - **Energy**: firing, skills, shields and drones use energy. Below 10% energy, reloading slows down.
 - **Shared vision**: anything one teammate (or drone, beacon, turret) sees, the whole team sees. Enemies that leave vision show a "last seen" marker.
 - **Bush ambush**: firing from a bush before the enemy has spotted you deals +25% damage.
@@ -52,6 +54,8 @@ Vehicles with a deploy / siege mode show the remaining switch time on the skill 
 
 - **Crystals** (personal): from resource shapes, monsters and enemy vehicles. Spend them to level up and get **upgrade points**. Turn on **Auto-allocate** in the Maintenance panel to have new points spent in the same order you assigned them by hand.
 - **Core blocks**: dropped by big reactor cores. Bring them home to give your team a lot of materials.
+- **Cargo depends on the vehicle**: heavier vehicles carry more crystals (light scouts ×0.6, mediums ×1.0, the heaviest ×1.4). Light vehicles are fast but carry less — and lose less when destroyed.
+- **Team supply**: crystals deposited at your core (`B`) or brought by team collectors go into the team supply. Every 10 s it is split: 20% always goes to whoever contributed (damage, healing allies, deposits); the rest goes to the core and to teammates by team vote — part is shared evenly, part fills up whoever is furthest behind in level, part again by contribution. Players idle for over 60 s get nothing.
 - **Evolution**: when your level is high enough, evolve in the field to the next tier. You may stay on your route or switch to a neighbouring one. At Tier 7 there are 20 specializations.
 - **Base swap**: inside your base safe zone you can switch to any unlocked vehicle (90 s cooldown).
 - **Shop and defenses**: at your base, defense zones or owned capture points you can buy consumables, AI helpers and build walls, turrets and repair stations.
