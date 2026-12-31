@@ -36,9 +36,9 @@ GUIDES (folder "docs")
 THE GAME
 - Top-down 10v10 team tank battle: hold capture points, upgrade your
   team core from Tier 1 to 7, then destroy the enemy core.
-- 78 vehicles on 10 routes (20 Tier-7 specializations) plus 38
+- 123 vehicles on 10 routes (32 Tier-7 specializations) plus 54
   experimental EXP vehicles (Custom Match / Tester panel).
-- 9 symmetric maps; front/side/rear armor, angles and ricochets.
+- 10 symmetric maps; front/side/rear armor, angles and ricochets.
 
 ONLINE MATCH (TESTERS)
 - Main menu -> "Online match (testers)". Every tester enters the same Tester key.

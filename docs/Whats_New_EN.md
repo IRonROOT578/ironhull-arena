@@ -2,6 +2,28 @@
 
 (English only.)
 
+## 2026-12-31
+- **Full Tech-Tree & Tier-7 Remake + Cross-Tier Balance**:
+  - Reworked the 123-vehicle mainline tech tree and all **32 Tier-7 specializations** (M0–M4) alongside a cross-tier balance pass, turret/ramming contact tuning, and improved bot role behavior.
+  - Added batch T7 selection, AI personality, per-item behavior, and match-start presets in the player/AI roster.
+- **New Experimental Vehicles (up to EXP-54) & Mode-Switch Rules**:
+  - **EXP-54 Quad-Form Transformer**: switches between **Normal**, **Limited-Arc Firepower**, **Recon**, and **Tank** forms, each with its own hull silhouette, hitbox, stats, and direct-switch skills (`Space` Tank / `F` Recon / `Q` Normal / `E` Firepower).
+  - **EXP-53** 3-step linear gear shift and **EXP-52** limb energy economy (load scaling, energy tiers, continuous grapple hold).
+  - **Mode-switch anti-abuse**: switching stances or siege modes locks weapons and introduces multi-dimensional transition vulnerability.
+- **HUD, Vital Bars & Spectate UX Overhaul**:
+  - **Independent vital bar slot selectors (Bar 1 / 2 / 3)** per group (Self / Spectate, Ally, Enemy) with clear color legends; reload progress and cargo stay hidden from allies.
+  - **5 independent vehicle name tag settings** (Self, Ally, Enemy, Spectate mode, Spectate-follow target: Always / Hold Alt / Off).
+  - **0-player team support** in Custom Match (`0vN`, `Nv0`, `0v0` spectate, `0vN` join red); spectating no longer forces your lobby vehicle onto Blue #1.
+  - **Distinct 3-tier Blue/Red palette** and team-colored corner viewfinder brackets (`⌜ ⌝ ⌞ ⌟`) for the spectate-followed vehicle.
+- **Camera, Visuals & Combat VFX**:
+  - Far-view zoom anti-jitter smoothing and optional keep-vehicle-on-screen pan limit.
+  - Tactical golden offscreen self-vehicle indicator arrow with clamped distance pill (`XXm`).
+  - 25+ multi-layer vector skill icons, upgraded dual-tier tactical grid, cover depth/bevels, glowing resource facets, dual-layer rotating Core Hex, projectile tracers, vehicle ground shadows, and layered explosion VFX.
+- **Turret Pivot Alignment, AI & Performance**:
+  - Aim line, spread cone, firing arc guides, penetration indicator, and muzzle spawns originate from `TurretPivot` for front/mid/rear turrets (including `EXP-42` coaxial 75 mm); full EN/KO localization parity maintained.
+  - Team-owned fixed turrets now attack visible wild swarms (neutral turrets remain mutually non-aggressive); bots no longer waste shockwave skills out of range.
+  - Decoupled HUD and minimap updates from the render loop, added nested-safe vision/stats and per-vehicle upgrade-totals caches, capped simulation catch-up steps, and removed hot-loop allocations — cutting frame/CPU/bot spikes by 44–59%.
+
 ## 2026-12-09
 - **New experimental vehicles** (Custom Match / Tester panel):
   - **EXP-35 Surge Battlecruiser**: triple main gun plus two AI secondary guns on each side — strongest when broadside to the enemy.
